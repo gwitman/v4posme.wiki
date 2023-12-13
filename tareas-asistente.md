@@ -1,3 +1,11 @@
+# 01) Limpiar oficina
+limpiar y barrer el piso
+limpiar escritorio y ordenar escritorio
+limpiar computadora y equipos electricos
+limpiar y ordenar las cajas
+limpiar ventanas y limpiar vitrina
+limpiar hacientos de moto taxi
+
 02) Revisar abonos de fidLocal
 03) Revisar abonos de posMe
 04) Aplicar abonos
@@ -13,16 +21,3 @@
 13) Venta de equipos
 
 14) mantener telefono cargado y equipos de instalacion.
-
-15) Limpiar oficina
-15-001) Limpiar y barrer el piso
-15-002) Limpiar escritorio y ordenar escritorio
-
-
-01) Limpiar oficina
-limpiar y barrer el piso
-limpiar escritorio y ordenar escritorio
-limpiar computadora y equipos electricos
-limpiar y ordenar las cajas
-limpiar ventanas y limpiar vitrina
-limpiar hacientos de moto taxi
