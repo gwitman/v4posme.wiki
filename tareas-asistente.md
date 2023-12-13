@@ -1,11 +1,10 @@
 01) Limpiar oficina
-**limpiar y barrer el piso
-**limpiar escritorio y ordenar escritorio
-**limpiar computadora y equipos electricos
-**limpiar y ordenar las cajas
-**limpiar ventanas y limpiar vitrina
-**limpiar hacientos de moto taxi
-
+01-001 limpiar y barrer el piso
+01-002 limpiar escritorio y ordenar escritorio
+01-003 limpiar computadora y equipos electricos
+01-004 limpiar y ordenar las cajas
+01-005 limpiar ventanas y limpiar vitrina
+01-006 limpiar hacientos de moto taxi
 
 02) Revisar abonos de fidLocal
 03) Revisar abonos de posMe
@@ -21,3 +20,4 @@
 12) Levantar inventarios
 13) Venta de equipos
 
+14) mantener telefono cargado y equipos de instalacion.
