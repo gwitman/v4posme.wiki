@@ -1,4 +1,4 @@
-# 01) Limpiar oficina
+Limpiar oficina
 limpiar y barrer el piso
 limpiar escritorio y ordenar escritorio
 limpiar computadora y equipos electricos
