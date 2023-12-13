@@ -14,7 +14,12 @@
 
 14) mantener telefono cargado y equipos de instalacion.
 
+15) Limpiar oficina
+15-001) Limpiar y barrer el piso
+15-002) Limpiar escritorio y ordenar escritorio
 
+
+01) Limpiar oficina
 limpiar y barrer el piso
 limpiar escritorio y ordenar escritorio
 limpiar computadora y equipos electricos
