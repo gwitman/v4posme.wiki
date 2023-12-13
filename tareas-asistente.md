@@ -1,10 +1,10 @@
-Limpiar oficina
-limpiar y barrer el piso
-limpiar escritorio y ordenar escritorio
-limpiar computadora y equipos electricos
-limpiar y ordenar las cajas
-limpiar ventanas y limpiar vitrina
-limpiar hacientos de moto taxi
+1. Limpiar oficina
+1. limpiar y barrer el piso
+1. limpiar escritorio y ordenar escritorio
+1. limpiar computadora y equipos electricos
+1. limpiar y ordenar las cajas
+1. limpiar ventanas y limpiar vitrina
+1. limpiar hacientos de moto taxi
 
 02) Revisar abonos de fidLocal
 03) Revisar abonos de posMe
