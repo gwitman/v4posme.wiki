@@ -1,10 +1,10 @@
 01) Limpiar oficina
-> *******limpiar y barrer el piso
-> *******limpiar escritorio y ordenar escritorio
-> *******limpiar computadora y equipos electricos
-> *******limpiar y ordenar las cajas
-> *******limpiar ventanas y limpiar vitrina
-> *******limpiar hacientos de moto taxi
+**limpiar y barrer el piso
+**limpiar escritorio y ordenar escritorio
+**limpiar computadora y equipos electricos
+**limpiar y ordenar las cajas
+**limpiar ventanas y limpiar vitrina
+**limpiar hacientos de moto taxi
 
 
 02) Revisar abonos de fidLocal
