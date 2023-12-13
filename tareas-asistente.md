@@ -5,7 +5,6 @@
 1. limpiar y ordenar las cajas
 1. limpiar ventanas y limpiar vitrina
 1. limpiar hacientos de moto taxi
-
 1. Revisar abonos de fidLocal
 1. Revisar abonos de posMe
 1. Aplicar abonos
@@ -15,9 +14,7 @@
 1. Realizar desembolos y contratos.
 1. Ordenar papaleria
 1. Revisar whatsapp de posMe y fidLocal
-
-1. 11) Capacitar a usuarios
-1. 12) Levantar inventarios
-1. 13) Venta de equipos
-
-1. 14) mantener telefono cargado y equipos de instalacion.
+1. Capacitar a usuarios
+1. Levantar inventarios
+1. Venta de equipos
+1. Mantener telefono cargado y equipos de instalacion.
