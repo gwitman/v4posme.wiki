@@ -14,10 +14,10 @@
 
 14) mantener telefono cargado y equipos de instalacion.
 
-01) Limpiar oficina
-01-001 limpiar y barrer el piso
-01-002 limpiar escritorio y ordenar escritorio
-01-003 limpiar computadora y equipos electricos
-01-004 limpiar y ordenar las cajas
-01-005 limpiar ventanas y limpiar vitrina
-01-006 limpiar hacientos de moto taxi
+
+limpiar y barrer el piso
+limpiar escritorio y ordenar escritorio
+limpiar computadora y equipos electricos
+limpiar y ordenar las cajas
+limpiar ventanas y limpiar vitrina
+limpiar hacientos de moto taxi
