@@ -18,3 +18,4 @@
 1. Levantar inventarios
 1. Venta de equipos
 1. Mantener telefono cargado y equipos de instalacion.
+1. Manejar los procesos del sistema
