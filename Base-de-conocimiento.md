@@ -12,6 +12,15 @@ https://drive.google.com/drive/folders/1Qit7YUV2X4sXOcO5y02BWwsrkd3u5K8P?usp=dri
 
 
 
+
+**Instalar app en la nube:**
+https://drive.google.com/file/d/13-uWYV0KxdSoD5ckOY6TR10brrHYFKAZ/view?usp=drive_link
+
+
+
+
+
+
 **Instalacion de posMe:**
 https://youtu.be/H4wCbpTuS_o
 
