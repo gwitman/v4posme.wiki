@@ -19,6 +19,10 @@ https://drive.google.com/file/d/13-uWYV0KxdSoD5ckOY6TR10brrHYFKAZ/view?usp=drive
 
 
 
+**Limpieza del server:**
+https://posme.net/v4posme/XXXXXXXXXX/public/core_merge/merge_of_posme_merge_to_posme_initialize
+
+
 
 
 **Instalacion de posMe:**
