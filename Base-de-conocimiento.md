@@ -8,3 +8,9 @@ C:\xampp\teamds2\nsSystem\v4posme\writable\logs\....
 **Archivo de carpeta compartida ruta:**
 https://drive.google.com/drive/folders/1Qit7YUV2X4sXOcO5y02BWwsrkd3u5K8P?usp=drive_link
 
+
+
+
+
+**Instalacion de posMe:**
+https://youtu.be/H4wCbpTuS_o
