@@ -18,3 +18,8 @@ https://youtu.be/H4wCbpTuS_o
 
 **Actualizacion de posMe:**
 https://youtu.be/3q9iKMQKyNo
+
+
+
+**Actualizacion de posMe v2**
+https://youtu.be/c_34z45ld-8
