@@ -1,10 +1,10 @@
-Archivo de log ruta:
+**Archivo de log ruta:**
 C:\xampp\teamds2\nsSystem\v4posme\writable\logs\....
 
 
 
 
 
-Archivo de carpeta compartida ruta:
+**Archivo de carpeta compartida ruta:**
 https://drive.google.com/drive/folders/1Qit7YUV2X4sXOcO5y02BWwsrkd3u5K8P?usp=drive_link
 
