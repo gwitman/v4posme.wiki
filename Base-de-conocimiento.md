@@ -14,3 +14,7 @@ https://drive.google.com/drive/folders/1Qit7YUV2X4sXOcO5y02BWwsrkd3u5K8P?usp=dri
 
 **Instalacion de posMe:**
 https://youtu.be/H4wCbpTuS_o
+
+
+**Actualizacion de posMe:**
+https://youtu.be/3q9iKMQKyNo
