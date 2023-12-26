@@ -23,3 +23,14 @@ https://youtu.be/3q9iKMQKyNo
 
 **Actualizacion de posMe v2**
 https://youtu.be/c_34z45ld-8
+
+
+
+
+**Script***
+actualizar moneda de articulos
+update tb_item set currencyID = 1;
+
+actualizar facturable de articulos
+update tb_item set isInvoice = 1;
+
