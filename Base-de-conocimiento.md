@@ -38,5 +38,5 @@ actualizar moneda de articulos
 
 
 actualizar facturable de articulos
-update tb_item set isInvoice = 1;
+`update tb_item set isInvoice = 1;`
 
