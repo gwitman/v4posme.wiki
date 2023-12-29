@@ -38,6 +38,9 @@ https://youtu.be/3q9iKMQKyNo
 https://youtu.be/c_34z45ld-8
 
 
+**Actualizacion error de : ALTER TABLE causes auto_increment resequenceing, resulting in duplicate entry 1 for key primary **
+https://www.youtube.com/watch?v=DZX01pe8vaM
+
 
 
 **Script**
