@@ -43,9 +43,9 @@ https://www.youtube.com/watch?v=DZX01pe8vaM
 
 
 
-**Script**
+**Scriptx**
 
-***
+
 
 actualizar moneda de articulos
 `update tb_item set currencyID = 1;`
