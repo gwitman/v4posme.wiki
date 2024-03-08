@@ -2,8 +2,11 @@
 C:\xampp\teamds2\nsSystem\v4posme\writable\logs\....
 
 
+**Mega Base de Datos:**
+https://mega.nz/folder/5DcwTaxR#IegYpTwGMVBlmE24NFwVGg
+**Mega APP**
 
-
+https://mega.nz/folder/Vb9jHZrD#QwVpvTFdOOh_9jyeKOcmzg
 
 **Archivo de carpeta compartida ruta:**
 https://drive.google.com/drive/folders/1Qit7YUV2X4sXOcO5y02BWwsrkd3u5K8P?usp=drive_link
